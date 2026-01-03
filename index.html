@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scam Message Detector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ Scam Message Detector</h1>
+            <p>Analyze messages for potential scams and fraud</p>
+        </div>
+
+        <div class="controls">
+            <div class="language-selector">
+                <select id="languageSelect" onchange="changeLanguage()">
+                    <option value="en">🇬🇧 English</option>
+                    <option value="hi">🇮🇳 हिंदी (Hindi)</option>
+                    <option value="es">🇪🇸 Español</option>
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="de">🇩🇪 Deutsch</option>
+                </select>
+            </div>
+            <button class="theme-toggle" onclick="toggleTheme()" title="Toggle dark mode">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </div>
+
+        <textarea id="messageInput" placeholder="Paste your message here to analyze..."></textarea>
+        
+        <button class="button" onclick="checkScam()">
+            <span id="buttonText">🔍 Analyze Message</span>
+        </button>
+
+        <div class="result-container" id="resultContainer">
+            <div class="risk-level" id="riskLevel"></div>
+            
+            <div class="score-container">
+                <div class="score-label">
+                    <span id="scoreLabel">Risk Score</span>
+                    <span id="scoreValue">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="details" id="details"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
